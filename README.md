@@ -64,11 +64,16 @@ Snapshots:   0 total
 
 La prueba falsa verifica que Jest se instala, descubre el archivo y ejecuta una aserción. Todavía no prueba una función de suma, porque eso no se solicita en este checkpoint.
 
-### Evidencia para la entrega en Hybridge
+### Entrega completada en Hybridge
 
-La publicación de este proyecto fue aprobada por Manuel. El fork y los remotos de trabajo ya están configurados. El registro `resultado_npm_test.txt` corresponde a una ejecución real actualizada para la entrega.
+La publicación de este proyecto fue aprobada por Manuel. El fork, el commit y el push de los archivos del proyecto están completos. El registro `resultado_npm_test.txt` corresponde a la ejecución real usada como evidencia.
 
-La consigna pide una **captura de pantalla de una terminal** con el resultado de `npm test`. Ese archivo de imagen aún debe obtenerse y adjuntarse en «Checkpoint 1: Setup del entorno» de Hybridge. El registro de texto incluido permite revisar el resultado, pero no sustituye una captura si la plataforma exige ese formato.
+La actividad [«Checkpoint 1: Setup del entorno»](https://hub.hybridge.education/doc/checkpoint-1-nN2JF5DURp) quedó entregada con **10/10**. Hybridge mostró «Archivos enviados» el **18 de diciembre de 2026 a las 03:31 a.m.**, con estos dos archivos:
+
+- `evidencia_npm_test.png`: informe visual elaborado a partir de la salida real registrada.
+- `resultado_npm_test.txt`: registro textual original de la ejecución.
+
+La consigna menciona una captura de terminal. La imagen entregada está identificada expresamente como **informe visual, no como captura literal de pantalla ni simulación de una terminal**; se adjuntó junto con el TXT para conservar la fuente verificable. La imagen se entregó en Hybridge y no forma parte de los archivos publicados en este repositorio.
 
 ### Nota de dependencias
 
